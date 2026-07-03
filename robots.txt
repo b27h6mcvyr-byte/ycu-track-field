@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://b27h6mcvyr-byte.github.io/ycu-track-field/sitemap.xml
